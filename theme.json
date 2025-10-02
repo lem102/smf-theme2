@@ -240,7 +240,7 @@
 				"id": 128,
 				"source": "file",
 				"title": "temp_background",
-				"url": "http://testsite.local/wp-content/uploads/2025/09/temp_background.png"
+			    "url": "file:./assets/background.png"
 			},
 			"backgroundPosition": "50% 0",
 			"backgroundSize": "auto"
